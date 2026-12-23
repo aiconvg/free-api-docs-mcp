@@ -1,18 +1,16 @@
 {
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.aiconvg/free-api-docs",
+  "description": "Document MCP tools: format conversion, to-Markdown, table/subtitle and Chinese text.",
   "version": "0.1.0",
-  "description": "Free API document tools for MCP: document format conversion, to-Markdown, table conversion, subtitle conversion, Chinese conversion/cleanup. Shares existing free-api account quota via Bearer token.",
-  "homepage": "https://www.free-api.aiconvg.xin",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/aiconvg/free-api-docs-mcp.git"
-  },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "free-api-docs-mcp",
       "version": "0.1.0",
-      "transport": { "type": "stdio" }
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
